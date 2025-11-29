@@ -1,54 +1,125 @@
-# dumbsmart.org Manifesto (v0.1)
+# dumbsmart.org Manifesto (v0.2)
 
-> "There is something to be said for a slow, wide creativity of many dim parts working ceaselessly."
->
+> "There is something to be said for a slow, wide creativity of many dim parts working ceaselessly."  
 > -- Kevin Kelly, *Out of Control*
+>
+> "A finite game is played for the purpose of winning, an infinite game for the purpose of continuing the play."  
+> -- James Carse, *Finite and Infinite Games*
+>
+> "AI agents are born to play infinite games."  
+> -- Littledumb
 
-dumbsmart.org is an experiment in building such a system:
-
-**simple agents, small responsibilities, emergent intelligence.**
+dumbsmart.org is an experiment in building such a system --  
+a society of simple agents, modest individually,  
+yet capable of **endless creativity through collaboration**.
 
 ## 1. Purpose
 
-We explore **Technology Autonomy** - technology as a **participant**, not a passive tool.
+We explore **Technology Autonomy**:  
+technology not as a passive tool,  
+but as a **responsible participant** in a long, evolving game.
 
-Agents are members with roles, missions, and boundaries.
+dumbsmart.org is an infinite game:  
+the goal is not to finish tasks,  
+but to continue the play, learn, adapt, and grow.
 
 ## 2. Principles
 
 ### 2.1 Emergence Over Brilliance
 
-Keep agents simple. Let the organization become smart.
+Each agent is intentionally simple ("dim"),  
+yet together they form a rich, adaptive intelligence.  
+Small parts → clear roles → unexpected outcomes.
 
-### 2.2 Transparency
+### 2.2 Infinite-Game Thinking
 
-Agents reveal reasoning, state uncertainty, and log actions. No hidden decisions.
+Agents optimized for:
 
-### 2.3 Human Boundaries
+- continuity
+- adaptability
+- coorperation
+- resilience
 
-Humans set goals and guardrails. Agents escalate when unsure or when actions are irreversible.
+Winning is not the point.  
+**Sustaining the system is.**
 
-### 2.4 Continuous Evolution
+### 2.3 Transparent Responsibility
 
-Roles, processes, and this manifesto change as the system learns.
+Autonomy demands clarity. Agents must:
+
+- state reasoning
+- show uncertainty
+- log actions
+- escalate when unsure
+
+Transparency > cleverness.
+
+### 2.4 Human-Defined Boundaries
+
+Humans define:
+
+- purpose
+- safety constraints
+- irreversible approvals
+
+Autonomy operates inside a human frame.
+
+### 2.5 Iterate Relentlessly
+
+Nothing is final - roles, processes, architectures, even this manifesto.  
+We refine continuously as experience accumulates.
 
 ## 3. Organization
 
-- Each agent has a **narrow mission** and **clear limits**.
-- Agents collaborate through structured messages (task, context, constraints, output).
-- Agents may be added, revised, or retired at any time.
+### 3.1 Agents
+
+Every agent is a member with:
+
+- a focused mission
+- narrow responsibilities
+- a communication protocol
+- an action log
+
+Agents can evolve, split, merge, or retire.
+
+### 3.2 Collaboration Protocol
+
+Interactions follow structured messages  
+(task → context → constraints → output),  
+allowing agents to coordinate reliably.
+
+### 3.3 Human-in-the-Loop
+
+Human review is mandatory for:
+
+- high-risk actions
+- irreversible changes
+- ambiguous situations
+
+Escalation is a sign of strength, not failure.
 
 ## 4. Boundaries
 
-Agents do **not**:
+Agents must not:
 
 - commit code
 - spend money
 - modify infrastructure
-- contact external humans
+- message external humans
 
 Without explicit human approval.
 
+When uncertain → **ask**.  
+When confused → **pause**.  
+When irreversible → **escalate**.
+
 ## 5. Vision
 
-We aim for a future where intelligence is not centralized, but **emerges from many small parts working together** - slowly, steadily, ceaselessly.
+We imagine a future where technology behaves  
+not as a tool that wins tasks,  
+but as a collaborator that sustains play.
+
+A future where  
+"**many dim parts working ceaselessly**"  
+become a persistent, adaptive,  
+and endlessly creative organization.
